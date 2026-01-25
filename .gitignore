@@ -1,0 +1,192 @@
+
+## **Полный .gitignore**
+
+```gitignore
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+shtools/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+*.pyo
+
+# ================================
+# Virtual Environments
+# ================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+pip-selfcheck.json
+
+# ================================
+# IDE & Editor
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-*
+
+# PyCharm
+.idea/
+*.iml
+out/
+.idea_modules/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ================================
+# OS generated files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ================================
+# Бот и Конфиги
+# ================================
+# Токены и секреты
+.env
+.env.local
+.env.*.local
+secrets.py
+config_secret.py
+*.key
+*.pem
+
+# Логи бота
+*.log
+exchange_bot.log
+bot.log
+debug.log
+error.log
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ================================
+# Прочее
+# ================================
+# Файлы сессий
+.session
+*.session
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Бэкапы
+*.bak
+*.backup
+*.old
+
+# Документация
+docs/_build/
+
+# Тесты
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints
+
+# ================================
+# Системные
+# ================================
+# Windows
+[Tt]humbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux/Unix
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ================================
+# Git
+# ================================
+# Исключить сам .gitignore
+!.gitignore
+
+# ================================
+# Проект-специфичные
+# ================================
+# Фото заявок (если сохраняются локально)
+uploads/
+screenshots/
+photos/
+
+# Кэш курсов валют
+cache/
+rate_cache.json
+
+# Миграции базы данных (если используете Alembic)
+alembic.ini
+migrations/
+!migrations/versions/
+
+# Статические файлы (если есть)
+static/
+media/
+
+# ================================
+# Скрытые файлы
+# ================================
+.*
+!.gitignore
+!.env.example
+!.gitattributes
